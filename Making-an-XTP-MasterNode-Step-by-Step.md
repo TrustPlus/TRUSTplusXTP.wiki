@@ -93,7 +93,7 @@ Paste this below:
 
 Change your Password, enter the ExternalIP address and enter MasternodePrivKey you just made.
 
-Press: Control+X
+Press: Control+X then y
 
 [enter]
 
@@ -103,7 +103,7 @@ Enter your settings on the bottom line in this format:
  
 mn1 <yourExternalIP>:37002 <your MasternodePrivKey> <your Transaction ID of the 100,000 XTP> 1
 
-Press: Control + X
+Press: Control+X then y
 
 [enter]
 
@@ -121,7 +121,7 @@ Congratulations you did it.
 
 Press: Control+A Control+D
 
-`./trustplusd masternode status`
+`./trustplus-cli masternode status`
 
 
 
