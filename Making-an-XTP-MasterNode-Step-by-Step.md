@@ -121,7 +121,13 @@ Congratulations you did it.
 
 Press: Control+A Control+D
 
-`./trustplus-cli masternode status`
+`./TRUSTplusXTP/src/trustplus-cli masternode status`
+
+If you see a message like this:
+
+"status": "Masternode input must have at least 15 confirmations"
+
+You are in great shape.
 
 
 
