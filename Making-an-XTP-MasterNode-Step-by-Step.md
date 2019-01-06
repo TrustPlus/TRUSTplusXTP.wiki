@@ -115,7 +115,7 @@ When it comes back up.
 
 `screen -R`
 
-`./trustplusd -printtoconsole`
+`./TRUSTplusXTP/src/trustplusd -printtoconsole`
 
 Congratulations you did it.
 
